@@ -1,0 +1,5 @@
+rules:
+  - when: {column: country_code, equals: IN}
+    then: {column: country_description, equals: India}
+  - when: {column: invoice_id, filled: true}
+    then: {column: invoice_date, required: true}
